@@ -1,0 +1,10 @@
+Optimizer,Activation,Validation Accuracy (%),Validation Loss
+Adam,relu,41.25,0.883
+Adam,elu,42.5,0.8521
+Adam,tanh,57.5,0.6909
+SGD,relu,41.25,0.7149
+SGD,elu,43.75,0.7449
+SGD,tanh,45.0,0.7781
+RMSprop,relu,45.0,0.6966
+RMSprop,elu,42.5,0.7927
+RMSprop,tanh,41.25,0.9114
